@@ -154,7 +154,7 @@ A resource management platform developed for HIVE Club to streamline coworking s
 
 ### Personal Portfolio
 
-My personal portfolio website showcasing my background, technical skills, projects, and journey as a developer. 
+My personal portfolio website showcasing my background, technical skills, projects, and journey as a developer. Built to present my work, highlight what I've been learning, and share my growth in web development.
 
 - Personal introduction and developer profile
 - Project showcase
@@ -208,12 +208,12 @@ Currently working on:
 <div align="center">
 
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=shadow-eljan&theme=dark&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shadow-eljan/shadow-eljan/output/fireworks-dark.svg" />
   <img alt="Eljan's animated GitHub contribution fireworks" src="https://raw.githubusercontent.com/shadow-eljan/shadow-eljan/output/fireworks.svg" width="100%" />
 </picture>
 
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=shadow-eljan&theme=dark&hide_border=true&background=07050C&ring=C59BFF&fire=A66CCD&currStreakLabel=C59BFF&sideLabels=E8D7FF&dates=B89AD8" />
 </div>
 
 ---
